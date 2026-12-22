@@ -2,8 +2,7 @@
 
 An interactive arcade-style Rock Paper Scissors game built using HTML, CSS, and JavaScript.
 
-**Play the Game:** ](https://dksms05.github.io/Rock-Paper-Scissors/)
-
+**Play the Game:** https://dksms05.github.io/Rock-Paper-Scissors/
 ## Features
 
 * 3-2-1 duel countdown with input locking during rolls
