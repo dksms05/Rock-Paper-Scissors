@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rock Paper Scissors</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Rock Paper Scissors</h1>
+  </header>
+
+  <main>
+    <div class="choices">
+      <div class="choice" id="rock" data-value="rock">
+        <img src="rock.png" alt="Rock" />
+      </div>
+      <div class="choice" id="paper" data-value="paper">
+        <img src="paper.png" alt="Paper" />
+      </div>
+      <div class="choice" id="scissors" data-value="scissors">
+        <img src="scissors - Copy.png" alt="Scissors" />
+      </div>
+    </div>
+
+    <div class="score-board">
+      <div class="score">
+        <p id="player-score">0</p>
+        <p>You</p>
+      </div>
+      <div class="score">
+        <p id="Bot-score">0</p>
+        <p>Bot</p>
+      </div>
+    </div>
+
+    <div id="duel-stage" class="duel-stage" aria-live="polite">
+      <div class="duel-side">
+        <span class="duel-label">YOU</span>
+        <div id="player-pick" class="duel-pick">?</div>
+      </div>
+      <div id="duel-vs" class="duel-vs">VS</div>
+      <div class="duel-side">
+        <span class="duel-label">BOT</span>
+        <div id="bot-pick" class="duel-pick">?</div>
+      </div>
+    </div>
+
+    <div class="hud-row">
+      <span id="streak-badge" class="badge">Streak: 0</span>
+      <span id="best-badge" class="badge">Best: 0</span>
+      <button id="reset-btn" type="button" class="reset-btn">Reset</button>
+    </div>
+
+    <div class="msg-container">
+      <p id="Message">Play your move!</p>
+    </div>
+  </main>
+
+  <canvas id="confetti-canvas"></canvas>
+  <script src="app.js"></script>
+</body>
+</html>
